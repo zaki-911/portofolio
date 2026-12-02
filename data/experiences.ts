@@ -12,10 +12,32 @@ export interface ExperienceItem {
 
 export const experiencesData: ExperienceItem[] = [
   {
-    id: 'diskominfo-bandung',
+    id: 'dj-works-bandung',
     number: '01',
+    company: 'DJWorks Bandung',
+    role: 'Digital Marketing Specialist',
+    period: 'Apr 2026 – Oct 2026 (Full-time)',
+    location: 'Bandung, Indonesia',
+    type: 'DIGITAL MARKETING & BRANDING',
+    descriptionPoints: [
+      'Managed end-to-end digital marketing initiatives and content creation focused on vehicle detailing, protection, and restoration services.',
+      'Produced high-quality photo and video collateral, documented service workflows, and curated digital assets to boost brand presence across social platforms.',
+      'Enhanced brand visibility and customer engagement through consistent, visually compelling promotional campaigns.',
+      'Streamlined digital asset organization and content production workflows to ensure brand-aligned marketing execution.',
+    ],
+    technologies: [
+      'Digital Marketing',
+      'Content Creation',
+      'Photo & Video Production',
+      'Brand Strategy',
+      'Asset Management',
+    ],
+  },
+  {
+    id: 'diskominfo-bandung',
+    number: '02',
     company: 'Diskominfo Kota Bandung',
-    role: 'Web Developer Intern',
+    role: 'Full Stack Developer Intern',
     period: 'Internship Experience',
     location: 'Bandung, Indonesia',
     type: 'Government Tech Internship',
@@ -29,7 +51,7 @@ export const experiencesData: ExperienceItem[] = [
   },
   {
     id: 'hima-sponsorship',
-    number: '02',
+    number: '03',
     company: 'Himpunan Mahasiswa Informatika – ITENAS',
     role: 'Manager of Sponsorship',
     period: 'Organizational Leadership',
@@ -46,7 +68,7 @@ export const experiencesData: ExperienceItem[] = [
   },
   {
     id: 'hima-psdm',
-    number: '03',
+    number: '04',
     company: 'Himpunan Mahasiswa Informatika – ITENAS',
     role: 'Staff of Human Resource Development (PSDM)',
     period: 'Organizational Development',

@@ -3,7 +3,7 @@ export interface CertificationItem {
   title: string;
   issuer: string;
   issuerShort: string;
-  category: 'AI & Data' | 'Deep Learning' | 'Software & DevOps' | 'Leadership';
+  category: 'QA' | 'AI & Data' | 'Deep Learning' | 'Software & DevOps' | 'Leadership';
   year: string;
   description: string;
   verificationBadge: string;
@@ -11,6 +11,36 @@ export interface CertificationItem {
 }
 
 export const certificationsData: CertificationItem[] = [
+  {
+    id: 'qa-dibimbing',
+    title: 'Quality Assurance',
+    issuer: 'Dibimbing.id (Feb 2026)',
+    issuerShort: 'Dibimbing',
+    category: 'QA',
+    year: '2026',
+    description: 'Comprehensive training in manual and automated software testing, test case design, API validation, and bug tracking workflows.',
+    verificationBadge: 'Verified Credential',
+  },
+  {
+    id: 'devops-dibimbing',
+    title: 'DevOps & System Engineering',
+    issuer: 'Dibimbing.id',
+    issuerShort: 'Dibimbing',
+    category: 'Software & DevOps',
+    year: '2026',
+    description: 'Continuous Integration & Deployment (CI/CD), containerization principles, server configuration, and infrastructure monitoring.',
+    verificationBadge: 'Verified Credential',
+  },
+  {
+    id: 'ds-ai-dibimbing',
+    title: 'Data Science & AI Machine Learning',
+    issuer: 'Dibimbing.id',
+    issuerShort: 'Dibimbing',
+    category: 'AI & Data',
+    year: '2026',
+    description: 'End-to-end data science lifecycle, feature engineering, predictive modeling, and model evaluation metrics.',
+    verificationBadge: 'Verified Credential',
+  },
   {
     id: 'hcia-ai',
     title: 'HCIA-AI',
@@ -20,6 +50,26 @@ export const certificationsData: CertificationItem[] = [
     year: '2025',
     description: 'Comprehensive certification in Huawei Certified ICT Associate - Artificial Intelligence concepts, algorithms, frameworks, and architecture.',
     verificationBadge: 'Verified Credential',
+  },
+  {
+    id: 'ai-engineer-komdigi',
+    title: 'AI Engineer for Millennials',
+    issuer: 'Kementerian Komunikasi dan Digital (Komdigi)',
+    issuerShort: 'Komdigi',
+    category: 'AI & Data',
+    year: '2025',
+    description: 'Applied artificial intelligence engineering, machine learning pipelines, and societal tech implementation programs.',
+    verificationBadge: 'Government Verified',
+  },
+  {
+    id: 'public-speaking-komdigi',
+    title: 'Public Speaking for Young Leaders',
+    issuer: 'Kementerian Komunikasi dan Digital (Komdigi)',
+    issuerShort: 'Komdigi',
+    category: 'Leadership',
+    year: '2025',
+    description: 'Executive communication, persuasive pitching, stakeholder engagement, and leadership articulation.',
+    verificationBadge: 'Government Verified',
   },
   {
     id: 'nvidia-deep-learning',
@@ -42,33 +92,13 @@ export const certificationsData: CertificationItem[] = [
     verificationBadge: 'Verified Credential',
   },
   {
-    id: 'ai-engineer-komdigi',
-    title: 'AI Engineer for Millennials',
-    issuer: 'Kementerian Komunikasi dan Digital (Komdigi)',
-    issuerShort: 'Komdigi',
-    category: 'AI & Data',
+    id: 'p2m-pr-supervisor',
+    title: 'Public Relations Division Supervisor (P2M)',
+    issuer: 'Panitia Pengabdian Pada Masyarakat (P2M)',
+    issuerShort: 'P2M Committee',
+    category: 'Leadership',
     year: '2024',
-    description: 'Applied artificial intelligence engineering, machine learning pipelines, and societal tech implementation programs.',
-    verificationBadge: 'Government Verified',
-  },
-  {
-    id: 'devops-dibimbing',
-    title: 'DevOps & System Engineering',
-    issuer: 'Dibimbing.id',
-    issuerShort: 'Dibimbing',
-    category: 'Software & DevOps',
-    year: '2024',
-    description: 'Continuous Integration & Deployment (CI/CD), containerization principles, server configuration, and infrastructure monitoring.',
-    verificationBadge: 'Verified Credential',
-  },
-  {
-    id: 'ds-ai-dibimbing',
-    title: 'Data Science & AI Machine Learning',
-    issuer: 'Dibimbing.id',
-    issuerShort: 'Dibimbing',
-    category: 'AI & Data',
-    year: '2024',
-    description: 'End-to-end data science lifecycle, feature engineering, predictive modeling, and model evaluation metrics.',
+    description: 'Served as Supervisor of the Public Relations Division in the P2M (Pengabdian Pada Masyarakat) community service program, coordinating external communications and stakeholder engagement.',
     verificationBadge: 'Verified Credential',
   },
   {
@@ -80,15 +110,5 @@ export const certificationsData: CertificationItem[] = [
     year: '2023',
     description: 'Exploratory data analysis, business metric calculation, spreadsheet analytics, and data-driven presentation.',
     verificationBadge: 'Verified Credential',
-  },
-  {
-    id: 'public-speaking-komdigi',
-    title: 'Public Speaking for Young Leaders',
-    issuer: 'Kementerian Komunikasi dan Digital (Komdigi)',
-    issuerShort: 'Komdigi',
-    category: 'Leadership',
-    year: '2023',
-    description: 'Executive communication, persuasive pitching, stakeholder engagement, and leadership articulation.',
-    verificationBadge: 'Government Verified',
   },
 ];

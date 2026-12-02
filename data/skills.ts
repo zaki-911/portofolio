@@ -1,6 +1,7 @@
 export interface SkillCategory {
   id: string;
   name: string;
+  filterLabel?: string;
   shortDescription: string;
   iconName: string;
   skills: string[];
@@ -82,5 +83,14 @@ export const skillCategories: SkillCategory[] = [
       'Visual Studio Code',
       'Figma',
     ],
+  },
+  {
+    id: 'software-testing-qa',
+    name: 'Software Testing & QA',
+    filterLabel: 'QA',
+    shortDescription:
+      'Ensuring software reliability, API integrity, and bug-free user experiences through structured manual and automated testing.',
+    iconName: 'shield-check',
+    skills: ['Postman', 'Selenium', 'Cypress', 'Jest', 'Playwright', 'Jira'],
   },
 ];

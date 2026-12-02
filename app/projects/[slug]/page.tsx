@@ -234,6 +234,21 @@ export default async function ProjectDetailPage({
                 </div>
               </div>
 
+              {project.liveUrl && (
+                <div className="pt-3 border-t border-[#D4AF37]/15">
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-sm bg-gradient-to-r from-[#F5D77F] via-[#D4AF37] to-[#B8860B] text-black font-mono font-bold text-sm tracking-[0.15em] uppercase shadow-[0_0_25px_rgba(212,175,55,0.4)] hover:shadow-[0_0_35px_rgba(212,175,55,0.6)] hover:brightness-105 active:scale-[0.98] transition-all duration-300"
+                  >
+                    <ExternalLink className="w-4 h-4 text-black" />
+                    <span>Watch Demo</span>
+                    <ArrowUpRight className="w-4 h-4 text-black" />
+                  </a>
+                </div>
+              )}
+
               {project.githubUrl ? (
                 <div className="pt-3 border-t border-[#D4AF37]/15">
                   <a

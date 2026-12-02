@@ -23,7 +23,7 @@ export function Experience() {
           </div>
 
           <div className="text-xs font-mono tracking-wider text-typography-muted">
-            <span>PUBLIC SECTOR TECH • ACADEMIC LEADERSHIP</span>
+            <span>DIGITAL MARKETING • PUBLIC SECTOR TECH • ACADEMIC LEADERSHIP</span>
           </div>
         </div>
 

@@ -67,7 +67,7 @@ export function Footer() {
                 href={personalData.socials.find((s) => s.name === 'Email')?.url || '#'}
                 className="text-xs font-mono text-typography-secondary hover:text-white transition-colors"
               >
-                contact@muhammadzaki.dev
+                zakimahran911@gmail.com
               </a>
             </div>
           </div>

@@ -10,6 +10,7 @@ import {
   Cpu,
   Globe,
   Wrench,
+  ShieldCheck,
   LucideIcon,
 } from 'lucide-react';
 
@@ -25,6 +26,7 @@ const iconMap: Record<string, LucideIcon> = {
   cpu: Cpu,
   globe: Globe,
   wrench: Wrench,
+  'shield-check': ShieldCheck,
 };
 
 export function SkillCard({ category, index }: SkillCardProps) {

@@ -10,6 +10,7 @@ export function Certifications() {
 
   const categories = [
     { label: 'ALL CREDENTIALS', value: 'all' },
+    { label: 'QA', value: 'QA' },
     { label: 'AI & DATA', value: 'AI & Data' },
     { label: 'DEEP LEARNING', value: 'Deep Learning' },
     { label: 'DEVOPS', value: 'Software & DevOps' },

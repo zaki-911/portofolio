@@ -94,7 +94,7 @@ export function About() {
                   Available
                 </div>
                 <div className="text-[11px] text-typography-muted font-sans mt-0.5">
-                  Data &amp; AI Engineering Roles
+                  QA, Data &amp; AI Engineering Roles
                 </div>
               </div>
             </div>

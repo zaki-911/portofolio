@@ -54,7 +54,7 @@ export function Skills() {
                     : 'bg-[#14141A] text-typography-secondary border-white/5 hover:border-[#D4AF37]/30 hover:text-white'
                 )}
               >
-                {cat.name.split(' ')[0]}
+                {cat.filterLabel || cat.name.split(' ')[0]}
               </button>
             ))}
           </div>

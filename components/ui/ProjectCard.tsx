@@ -94,21 +94,35 @@ export function ProjectCard({ project, className }: ProjectCardProps) {
               <ArrowUpRight className="w-3.5 h-3.5 text-[#D4AF37] transition-transform duration-200 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
             </Link>
 
-            {project.githubUrl ? (
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`GitHub repository for ${project.title}`}
-                className="text-typography-muted hover:text-gold-300 transition-colors p-1"
-              >
-                <Github className="w-4 h-4" />
-              </a>
-            ) : (
-              <span className="text-[10px] font-mono text-typography-muted/50 uppercase tracking-wider">
-                Institutional
-              </span>
-            )}
+            <div className="flex items-center gap-3">
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-sm bg-gradient-to-r from-[#F5D77F] via-[#D4AF37] to-[#B8860B] text-black font-mono font-bold text-xs tracking-wider uppercase shadow-[0_0_18px_rgba(212,175,55,0.35)] hover:shadow-[0_0_26px_rgba(212,175,55,0.6)] hover:brightness-105 active:scale-[0.98] transition-all duration-200 group/demo"
+                >
+                  <span>WATCH DEMO</span>
+                  <ArrowUpRight className="w-4 h-4 text-black transition-transform duration-200 group-hover/demo:translate-x-0.5 group-hover/demo:-translate-y-0.5" />
+                </a>
+              )}
+
+              {project.githubUrl ? (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`GitHub repository for ${project.title}`}
+                  className="text-typography-muted hover:text-gold-300 transition-colors p-1"
+                >
+                  <Github className="w-4 h-4" />
+                </a>
+              ) : !project.liveUrl ? (
+                <span className="text-[10px] font-mono text-typography-muted/50 uppercase tracking-wider">
+                  Institutional
+                </span>
+              ) : null}
+            </div>
           </div>
         </div>
       </div>

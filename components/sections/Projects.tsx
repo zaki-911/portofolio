@@ -14,14 +14,20 @@ export function Projects() {
     { label: 'ALL WORKS', value: 'all' },
     { label: 'AI & VISION', value: 'ai' },
     { label: 'FULL-STACK', value: 'web' },
-    { label: 'EDTECH GAME', value: 'game' },
+    { label: 'WEB GIS', value: 'gis' },
+    { label: 'QA', value: 'qa' },
   ];
 
   const filteredProjects = projectsData.filter((project) => {
     if (activeCategory === 'all') return true;
-    if (activeCategory === 'ai') return project.category.includes('Artificial Intelligence');
+    if (activeCategory === 'ai')
+      return (
+        project.category.includes('Artificial Intelligence') ||
+        project.category.toUpperCase().includes('COMPUTER VISION')
+      );
     if (activeCategory === 'web') return project.category.includes('Full-Stack');
-    if (activeCategory === 'game') return project.category.includes('Game');
+    if (activeCategory === 'gis') return project.category.toUpperCase().includes('WEB GIS');
+    if (activeCategory === 'qa') return project.category.toUpperCase().includes('QUALITY ASSURANCE');
     return true;
   });
 
@@ -73,7 +79,7 @@ export function Projects() {
         <div className="mt-12 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-typography-muted">
           <span>* Each technical artifact includes architectural specifications, model benchmarks, and source code.</span>
           <a
-            href="https://github.com/muhammad-zaki"
+            href="https://github.com/zaki-911"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-gold-300 hover:text-white transition-colors uppercase tracking-wider"
