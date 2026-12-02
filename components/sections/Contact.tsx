@@ -1,11 +1,33 @@
 'use client';
 
 import React, { useState } from 'react';
-import { useForm } from 'react-hook-form';
-import { zodResolver } from '@hookform/resolvers/zod';
+import { useForm, Resolver } from 'react-hook-form';
 import { SocialLinks } from '@/components/ui/SocialLinks';
 import { contactFormSchema, ContactFormData } from '@/lib/validations';
-import { Send, CheckCircle2, AlertCircle, Loader2, MessageSquare, ArrowUpRight } from 'lucide-react';
+import { Send, CheckCircle2, AlertCircle, Loader2, MessageSquare } from 'lucide-react';
+
+const contactResolver: Resolver<ContactFormData> = async (values) => {
+  const result = contactFormSchema.safeParse(values);
+  if (result.success) {
+    return { values: result.data, errors: {} };
+  }
+
+  const fieldErrors: Record<string, { type: string; message: string }> = {};
+  for (const issue of result.error.issues) {
+    const fieldName = String(issue.path[0] ?? '');
+    if (fieldName && !fieldErrors[fieldName]) {
+      fieldErrors[fieldName] = {
+        type: String(issue.code),
+        message: issue.message,
+      };
+    }
+  }
+
+  return {
+    values: {},
+    errors: fieldErrors,
+  };
+};
 
 export function Contact() {
   const [formStatus, setFormStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
@@ -17,7 +39,7 @@ export function Contact() {
     reset,
     formState: { errors },
   } = useForm<ContactFormData>({
-    resolver: zodResolver(contactFormSchema),
+    resolver: contactResolver,
   });
 
   const onSubmit = async (data: ContactFormData) => {
@@ -25,27 +47,34 @@ export function Contact() {
     setStatusMessage('');
 
     try {
-      const response = await fetch('/api/contact', {
+      const response = await fetch('https://formsubmit.co/ajax/zakimahran911@gmail.com', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
+          Accept: 'application/json',
         },
-        body: JSON.stringify(data),
+        body: JSON.stringify({
+          name: data.fullName,
+          email: data.email,
+          subject: data.subject,
+          message: data.message,
+          _subject: 'New Message from Portfolio',
+        }),
       });
 
       const result = await response.json();
 
-      if (response.ok && result.success) {
+      if (response.ok && (result.success === true || result.success === 'true')) {
         setFormStatus('success');
-        setStatusMessage(result.message || 'Thank you! Your message has been sent successfully.');
+        setStatusMessage('Thank you! Your message has been sent successfully to zakimahran911@gmail.com.');
         reset();
       } else {
         setFormStatus('error');
-        setStatusMessage(result.error || 'Failed to send message. Please try again.');
+        setStatusMessage(result.message || result.error || 'Failed to send message. Please try again.');
       }
     } catch {
       setFormStatus('error');
-      setStatusMessage('Network error occurred. Please try again or email directly.');
+      setStatusMessage('Network error occurred. Please try again or email zakimahran911@gmail.com directly.');
     }
   };
 
@@ -222,7 +251,7 @@ export function Contact() {
                 {formStatus === 'loading' ? (
                   <>
                     <Loader2 className="w-4 h-4 animate-spin text-black" />
-                    <span>TRANSMITTING MESSAGE...</span>
+                    <span>Sending...</span>
                   </>
                 ) : (
                   <>
