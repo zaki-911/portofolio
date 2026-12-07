@@ -119,7 +119,7 @@ export function ProjectCard({ project, className }: ProjectCardProps) {
                 </a>
               ) : !project.liveUrl ? (
                 <span className="text-[10px] font-mono text-typography-muted/50 uppercase tracking-wider">
-                  Institutional
+                  {project.footerLabel || 'Institutional'}
                 </span>
               ) : null}
             </div>

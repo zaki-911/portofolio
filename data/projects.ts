@@ -14,6 +14,7 @@ export interface ProjectItem {
   featured: boolean;
   githubUrl?: string;
   liveUrl?: string;
+  footerLabel?: string;
 }
 
 export const projectsData: ProjectItem[] = [
@@ -140,9 +141,40 @@ export const projectsData: ProjectItem[] = [
     featured: true,
   },
   {
+    id: 'krsbi-humanoid-soccer-robot',
+    slug: 'krsbi-humanoid-soccer-robot',
+    number: '05',
+    title: 'KRSBI Humanoid Soccer Robot',
+    category: 'ROBOTICS / AUTONOMOUS SYSTEMS',
+    image: '/images/krsbi-robot.jpg',
+    shortDescription:
+      'Designed and developed an autonomous humanoid soccer robot compliant with the 2022 Kontes Robot Indonesia (KRI) – Kontes Robot Sepak Bola Indonesia (KRSBI) Humanoid regulations by Pusat Prestasi Nasional (Kemendikbudristek RI).',
+    fullDescription:
+      'Designed and developed an autonomous bipedal humanoid soccer robot engineered to meet the 2022 Kontes Robot Indonesia (KRI) – Kontes Robot Sepak Bola Indonesia (KRSBI) Humanoid competition regulations by Pusat Prestasi Nasional (Kemendikbudristek RI). Integrating a Raspberry Pi 5 vision brain running YOLOv5 real-time ball detection, an MPU-9250/6500 IMU acceleration sensor, multi-joint servo actuators, and inverse kinematics gait control, the robot autonomously perceives the field, tracks the ball, and executes coordinated locomotion.',
+    highlights: [
+      'Built an autonomous humanoid platform compliant with the 2022 KRI – KRSBI Humanoid competition guidelines by Puspresnas (Kemendikbudristek RI).',
+      'Deployed real-time ball detection using YOLOv5 on Raspberry Pi 5 paired with an onboard USB camera.',
+      'Integrated an MPU-9250/6500 inertial acceleration sensor and multi-axis servo motors for balance feedback and joint actuation.',
+      'Implemented inverse kinematics motion and gait routines with structured, competition-ready wire management.',
+    ],
+    challenges: [
+      'Achieving stable bipedal walking and balance recovery during dynamic ball tracking and kicking maneuvers.',
+      'Running real-time computer vision inference within embedded compute, thermal, and power constraints onboard the humanoid chassis.',
+    ],
+    technologies: ['Robotics', 'Computer Vision', 'C++', 'Inverse Kinematics'],
+    architecture: [
+      'Vision Processing: Raspberry Pi 5 running YOLOv5 real-time object detection from onboard camera frames.',
+      'Balance & Sensing: MPU-9250/6500 acceleration and orientation sensor providing posture feedback.',
+      'Motion & Kinematics: C++ inverse kinematics solver generating synchronized servo joint trajectories.',
+      'Actuation Hardware: Multi-DOF servo motor joints with organized power and signal wiring.',
+    ],
+    featured: true,
+    liveUrl: 'https://www.youtube.com/shorts/nY1ZRqlyP5M',
+  },
+  {
     id: 'esp32-mqtt-rc-tank',
     slug: 'esp32-mqtt-based-rc-tank',
-    number: '05',
+    number: '06',
     title: 'ESP32 & MQTT-Based RC Tank',
     category: 'INTERNET OF THINGS / ROBOTICS',
     image: '/images/rc-tank.jpg',
@@ -173,7 +205,7 @@ export const projectsData: ProjectItem[] = [
   {
     id: 'facial-emotion-detection-system',
     slug: 'facial-emotion-detection-system',
-    number: '06',
+    number: '07',
     title: 'Facial Emotion Detection System',
     category: 'MACHINE LEARNING / COMPUTER VISION',
     image: '/images/emotion-detection.jpg',
