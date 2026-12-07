@@ -58,7 +58,7 @@ export const experiencesData: ExperienceItem[] = [
     location: 'Bandung, Indonesia',
     type: 'Student Organization Leadership',
     descriptionPoints: [
-      'Coordinated and managed 20 staff members across all sponsorship and external partnership operations.',
+      'Coordinated and managed 16 staff members across all sponsorship and external partnership operations.',
       'Led sponsorship acquisition and partnership development strategies with corporate partners and public agencies.',
       'Managed sponsorship contributions involving fresh money, in-kind sponsorship, and high-reach media partnerships.',
       'Supported the execution of IDTC (Itenas Digital Transformation Competition), a national-level technology competition.',
