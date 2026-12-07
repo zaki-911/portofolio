@@ -27,7 +27,7 @@ export function Hero() {
             {/* Editorial Serif Kicker (Reference: "YET THE STORY OF") */}
             <div className="flex items-center justify-center lg:justify-start gap-3">
               <span className="font-serif italic text-sm sm:text-base tracking-[0.25em] text-[#C5A059] uppercase">
-                YET THE STORY OF
+                Portofolio
               </span>
               <span className="hidden sm:inline-block w-8 h-[1px] bg-[#D4AF37]/50" />
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/5 text-[11px] font-mono text-typography-secondary">
